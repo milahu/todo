@@ -1544,6 +1544,46 @@ see also: [The future of content filtering (declarativeNetRequest, Manifest v3, 
 
 
 
+### collaborative proofreading of scanned books
+
+aka: [dproofreaders](https://github.com/DistributedProofreaders/dproofreaders) instances for copyright-protected books
+
+[collaborative proofreading of scanned books](https://www.reddit.com/r/Annas_Archive/comments/1n36rw2/collaborative_proofreading_of_scanned_books/)
+
+<blockquote>
+
+in rare cases, books are not available from [shadow libraries](https://open-slum.org/), then i buy the book in paper format (because the official ebooks have shitty image resolutions, maybe 72dpi) (because i prefer PDF format for redistribution via print), remove the binding (with a guillotine cutter), and send the pages through my ADF scanner ([Brother ADS-3000N](https://geizhals.de/brother-imagecenter-ads-3000n-ads3000nux1-a1375507.html)) at 600dpi, and run tesseract OCR on the image files to get hocr files, which later can be converted to a PDF. that is the easy part.
+
+the hard part is proofreading the tesseract output files (hocr files). most [hocr editors](https://github.com/zacharywhitley/awesome-ocr/pull/7) suck, so i created my own [hocr-editor-qt](https://github.com/milahu/hocr-editor-qt) to edit hocr files. but still, reading a book takes time, and it would be nice to speed up that process by collaborative proofreading.
+
+for public domain books, there is [pgdp.net](https://www.pgdp.net/) (based on [dproofreaders](https://github.com/DistributedProofreaders/dproofreaders)), but for pirated books...? maybe a different dproofreaders instance, but from my first impression, dproofreaders is only a plaintext editor, but i want to edit both text and bbox positions in hocr files tracked in git repos. (or is dproofreaders better than i think?)
+
+sure, i could skip the OCR proofreading part, and upload a broken PDF to libgen, to make the release as soon as possible, and maybe upload a fixed PDF later... but thats not my style, i dont want to add garbage data to libgen... but then, users will have to wait longer for my release
+
+ideas...?
+
+my done projects:
+
+- [David Rogers Webb - Die große Enteignung (2024)](https://github.com/milahu/enteignung)
+
+my todo projects:
+
+- [Doug Casey - The Preparation (2025)](https://github.com/milahu/the-preparation-by-doug-casey-2025)
+- [André Schmitt - Wenn die Krise kommt (2025)](https://github.com/milahu/andre-schmitt-wenn-die-krise-kommt-2025)
+- [Julia Ross - Was die Seele essen will: Die Mood Cure (2015)](https://github.com/milahu/julia-ross-die-mood-cure)
+- [Jan van Helsing - Whistleblower (2016)](https://github.com/milahu/jan-van-helsing-whistleblower)
+- [Hanno Vollenweider - Bankster: Wohin Milch und Honig fließen (2016)](https://github.com/milahu/hanno-vollenweider-bankster-2016)
+- [Gunnar Kunz - Achtung! Sie verlassen den demokratischen Sektor (2024)](https://github.com/milahu/gunnar-kunz-sie-verlassen-den-demokratischen-sektor-2024)
+
+... see also [github.com/milahu/books](https://github.com/milahu/books)
+
+when my github repos are removed via DMCA takedown requests
+then i move my repos to [darknet-git-hosting-services](https://github.com/milahu/darknet-git-hosting-services)
+
+</blockquote>
+
+
+
 ## similar projects
 
 - https://github.com/open-source-ideas/ideas
